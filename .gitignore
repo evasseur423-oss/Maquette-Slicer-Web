@@ -1,8 +1,8 @@
-# Dossiers de compilation et exécutables volumineux (Setup, Portable, DMG, etc.)
-dist/
-out/
-build/
-release/
+# Dossiers de compilation à la racine et exécutables volumineux (ancrés avec / pour ne pas bloquer vendor/three/build/)
+/dist/
+/out/
+/build/
+/release/
 *.exe
 *.dmg
 *.pkg
@@ -13,7 +13,11 @@ release/
 *.nsis.7z
 *.7z
 
-# Dépendances Node.js (réinstallées automatiquement par npm ci / npm install sur GitHub)
+# Copies imbriquées éventuelles d'anciens dépôts locaux
+/Maquette Slicer Studio/
+/Maquette Slicer Web/
+
+# Dépendances Node.js (les bibliothèques web autonomes restent suivies dans src/ et vendor/)
 node_modules/
 
 # Fichiers temporaires et logs
